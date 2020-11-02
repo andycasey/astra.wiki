@@ -4,3 +4,4 @@ TODO:
 - [ ] Inconsistency in obj (from data model) and apogee_id (in apogee_drp schema)
 - [ ] Do we need apstar as a parameter in apStar data model? (defaults: "star")
 - [ ] Confirm: healpix and healpixgrp are always calculable given obj? Or not for IAU names etc?
+- [ ] SDSS4 ApVisit files have 2x as many pixels as SDSS5 ApVisit files. What do?
