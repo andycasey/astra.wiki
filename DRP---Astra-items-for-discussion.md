@@ -5,3 +5,7 @@ TODO:
 - [ ] Do we need apstar as a parameter in apStar data model? (defaults: "star")
 - [ ] Confirm: healpix and healpixgrp are always calculable given obj? Or not for IAU names etc?
 - [ ] SDSS4 ApVisit files have 2x as many pixels as SDSS5 ApVisit files. What do?
+- [ ] File indicated in database does not exist on SAS::
+```
+ApStarFile(telescope="apo25m", obj="2M07333300+3025567", healpix=48545, apstar="stars", apred="daily")
+```
