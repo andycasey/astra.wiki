@@ -32,5 +32,7 @@ RuntimeError: The NVIDIA driver on your system is too old (found version 10010).
 
 Then do this:
 ```
-pip install torch==1.3.1+cu100 torchvision==0.4.2+cu100 -f https://download.pytorch.org/whl/torch_stable.html
+pip install torch==1.5.1 torchvision==0.6.1
 ```
+
+(You want `torch` > 1.5 as there were big changes in how models were saved)
