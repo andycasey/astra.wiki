@@ -45,6 +45,11 @@ export CUDA_VISIBLE_DEVICES=""
 
 ## 2020-11-17
 Trying:
+
+This seems to have worked:
+
 ```
 pip install torch==1.7.0+cpu torchvision==0.8.1+cpu torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html
 ```
+
++/- with `CUDA_VISIBLE_DEVICES`
