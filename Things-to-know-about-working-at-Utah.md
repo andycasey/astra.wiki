@@ -36,3 +36,9 @@ pip install torch==1.5.1 torchvision==0.6.1
 ```
 
 (You want `torch` > 1.5 as there were big changes in how models were saved)
+
+And add the following to your `~/.bash_profile`:
+
+```
+export CUDA_VISIBLE_DEVICES=""
+```
