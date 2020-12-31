@@ -53,3 +53,11 @@ pip install torch==1.7.0+cpu torchvision==0.8.1+cpu torchaudio==0.7.0 -f https:/
 ```
 
 +/- with `CUDA_VISIBLE_DEVICES`
+
+## 2021-01-01
+
+My 2021 is already spent fucking trying to fix installation bullshit issues that I don't have write permission to fix. Fucking utah systems! Break it on you but sit and wait for them to fix it.
+
+If you're using the mwm 3.8.5 then remove any other instances of torch and just fuckin
+``pip install torch`` the fucker
+
