@@ -61,3 +61,17 @@ My 2021 is already spent fucking trying to fix installation bullshit issues that
 If you're using the mwm 3.8.5 then remove any other instances of torch and just fuckin
 ``pip install torch`` the fucker
 
+
+## To install shit via conda at utah
+(Of course: none of this is written down anywhere, because why would it ever need to be)
+
+I think you need to first become "sdssunit".  To do that:
+sudo su - sdssunit
+then type in your normal password.
+
+The retry the conda install or pip install
+You might at some point be asked for the password to sdssunit's ssh key which is just the common sdss5 password.
+
+Then `ml <env_name>`
+then try to install shit
+
