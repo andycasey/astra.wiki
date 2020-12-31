@@ -36,3 +36,6 @@ Then from https://pytorch.org/ with Cuda 10.2:
 ``conda install pytorch torchvision torchaudio cudatoolkit=10.2 -c pytorch``
 
 
+## Request an interactive GPU node to test shit
+
+``srun --nodes=1 --ntasks=1 --partition=notchpeak-gpu --account=notchpeak-gpu --gres=gpu --time=04:00:00 --mem=24GB --pty /bin/bash -l``
