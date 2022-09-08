@@ -1,3 +1,4 @@
+```
 (astra_base) [u6020307@fortytwo.sdss.utah.edu:~]$ airflow webserver
 Traceback (most recent call last):
   File "/uufs/chpc.utah.edu/common/home/sdss50/software/pkg/miniconda/3.8.5_astra/envs/astra_base/bin/airflow", line 33, in <module>
@@ -36,7 +37,7 @@ Traceback (most recent call last):
     from cryptography.hazmat.bindings._rust import (
 ImportError: /lib64/libc.so.6: version `GLIBC_2.28' not found (required by /uufs/chpc.utah.edu/common/home/sdss50/software/pkg/miniconda/3.8.5_astra/envs/astra_base/lib/python3.9/site-packages/cryptography/hazmat/bindings/_rust.abi3.so)
 
-
+```
 
 See https://github.com/zappa/Zappa/issues/1063
 
