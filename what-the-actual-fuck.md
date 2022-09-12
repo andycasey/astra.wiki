@@ -1,4 +1,10 @@
-```(astra_base) [u6020307@mwm:astra]$ python -c 'from astra.tools.spectrum import SpectrumList; from astra.contrib.apogeenet import StellarParameters'
+This works:
+```
+(astra_base) [u6020307@mwm:astra]$ python -c 'from astra.tools.spectrum import SpectrumList; from astra.contrib.apogeenet import StellarParameters'
+```
+
+But this fails:
+```
 (astra_base) [u6020307@mwm:astra]$ python -c 'from astra.contrib.apogeenet import StellarParameters'
 [ERROR]: Traceback (most recent call last):
   File "<string>", line 1, in <module>
