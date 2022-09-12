@@ -1,4 +1,4 @@
-(astra_base) [u6020307@mwm:astra]$ python -c 'from astra.tools.spectrum import SpectrumList; from astra.contrib.apogeenet import StellarParameters'
+```(astra_base) [u6020307@mwm:astra]$ python -c 'from astra.tools.spectrum import SpectrumList; from astra.contrib.apogeenet import StellarParameters'
 (astra_base) [u6020307@mwm:astra]$ python -c 'from astra.contrib.apogeenet import StellarParameters'
 [ERROR]: Traceback (most recent call last):
   File "<string>", line 1, in <module>
@@ -31,3 +31,4 @@
   File "/uufs/chpc.utah.edu/common/home/sdss50/software/pkg/miniconda/3.8.5_astra/envs/astra_base/lib/python3.9/site-packages/scipy/optimize/_linprog_highs.py", line 20, in <module>
     from ._highs._highs_wrapper import _highs_wrapper
 ImportError: /uufs/chpc.utah.edu/sys/installdir/gcc/9.2.0/lib64/libstdc++.so.6: version `GLIBCXX_3.4.29' not found (required by /uufs/chpc.utah.edu/common/home/sdss50/software/pkg/miniconda/3.8.5_astra/envs/astra_base/lib/python3.9/site-packages/scipy/optimize/_highs/_highs_wrapper.cpython-39-x86_64-linux-gnu.so)
+```
